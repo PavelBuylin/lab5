@@ -1,0 +1,13 @@
+.facts div {
+	padding: 14px;
+	border-bottom: 1px solid #2c3450;
+	margin-bottom: 25px;
+}
+.facts dt {
+	color: #a9b0c2;
+	font-size: 15px;
+}
+.facts dd {
+	margin: 0;
+	font-weight: 600;
+}

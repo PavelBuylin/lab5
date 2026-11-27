@@ -1,0 +1,235 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background: #0f1322;
+	color: #e9e6e1;
+	font-size: 18px;
+	line-height: 1.6;
+	font-family: system-ui, Arial, sans-serif;
+}
+img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+a {
+	color: #8fb0ff;
+}
+p {
+	max-width: 650px;
+}
+h1,
+h2,
+h3 {
+	margin: 0 0 16px;
+	line-height: 1.1;
+}
+h1 {
+	font-size: 36px;
+}
+h2 {
+	font-size: 26px;
+}
+h3 {
+	font-size: 21px;
+	margin-bottom: 4px;
+}
+.wrap {
+	max-width: 1100px;
+	padding-inline: 20px;
+	margin-inline: auto;
+}
+
+.wrap h2 {
+	margin-top: 20px;
+}
+
+/* Шапка */
+.site-header {
+	border-bottom: 1px solid #2c3450;
+}
+.bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 32px;
+	padding-block: 14px;
+}
+.brand {
+	color: #e9e6e1;
+	font-weight: 800;
+	text-decoration: none;
+	border-left: 6px solid #c8202b;
+	padding-left: 11px;	
+}
+.site-header ul {
+	display: flex;
+	list-style: none;
+}
+.site-header li a {
+	display: block;
+	padding: 8px 14px;
+	color: #a9b0c2;
+	text-decoration: none;
+	border-bottom: 3px solid transparent;
+}
+.site-header li a:hover,
+.site-header li a[aria-current] {
+	color: #e9e6e1;
+}
+.site-header li a[aria-current] {
+	border-bottom-color: #c8202b;
+}
+
+/* Секції */
+.hero {
+	background: #8fb0ff0d;
+	border-bottom: 1px solid #2c3450;
+	padding-block: 40px;
+}
+.hero h1 span {
+	display: block;
+	color: #a9b0c2;
+}
+.lead {
+	font-size: 20px;
+}
+section .block {
+	padding-block: 40px;
+}
+section .block {
+	border-top: 1px solid #2c3450;
+}
+.page-title {
+	padding-top: 40px;
+}
+
+.hero-grid,
+.split,
+.cast {
+	display: grid;
+	gap: 32px;
+}
+
+/* Кнопки */
+.actions {
+	display: flex;
+	gap: 12px;
+	margin-top: 24px;
+}
+.btn {
+	padding: 12px 22px;
+	border: 2px solid #c8202b;
+	border-radius: 4px;
+	background: #c8202b;
+	color: #fff;
+	font-weight: 600;
+	text-decoration: none;
+}
+.btn.ghost {
+	background: transparent;
+	border-color: #2c3450;
+	color: #e9e6e1;
+}
+.btn:hover {
+	filter: brightness(1.1);
+}
+
+/* Персонажі */
+.cast {
+	list-style: none;
+}
+.card {
+	background: #171c2e;
+	border: 1px solid #2c3450;
+	border-radius: 4px;
+}
+.card img {
+	width: 100%;
+	aspect-ratio: 3 / 5;
+	object-fit: cover;
+}
+.card .body {
+	padding: 16px;
+}
+.actor {
+	margin: 0;
+	color: #ff7a7e;
+	font-weight: 600;
+}
+
+/* Сюжет */
+.notice {
+	max-width: 650px;
+	margin-block: 24px;
+	padding: 16px 20px;
+	background: #171c2e;
+	border-left: 6px solid #c8202b;
+}
+.steps {
+	max-width: 700px;
+	padding-left: 28px;
+}
+.steps li {
+	padding: 0 0 20px 8px;
+}
+.steps li::marker {
+	color: #ff7a7e;
+	font-weight: 800;
+}
+.steps p {
+	color: #a9b0c2;
+}
+.split .plot {
+	margin-top: 24px;
+}
+
+.plot {
+	transition: 0.5s;
+}
+.plot:hover {
+	transform: scale(1.03);
+}
+
+@media (min-width: 600px) and (max-width: 899px) {
+	h1 {
+		font-size: 48px;
+	}
+	h2 {
+		font-size: 32px;
+	}
+	.hero {
+		padding-block: 60px;
+	}
+	section.block {
+		padding-block: 56px;
+	}
+	.cast {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+@media (min-width: 900px) {
+	h1 {
+		font-size: 64px;
+	}
+	h2 {
+		font-size: 38px;
+	}
+	.hero {
+		padding-block: 80px;
+	}
+	section.block {
+		padding-block: 72px;
+	}
+	.hero-grid,
+	.split {
+		grid-template-columns: 1fr 1fr;
+	}
+	.cast {
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+	}
+}
